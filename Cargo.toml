@@ -1,0 +1,9 @@
+[package]
+name = "sandfall"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Turn a pile of sand into an SVG with a tiny cellular automaton"
+
+[dependencies]
